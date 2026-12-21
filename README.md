@@ -6,8 +6,8 @@ Associate Software Engineer, Hexaware Technologies, Hyderabad
 - **Routine:** 10 problems every day, after the day's Naukri applications
 - **Language:** Python 3
 - **Focus:** Interview DSA — Easy + Medium, unsolved first
-- **Profile progress:** 339 solved (start) → 349 on 11 Nov 2026 → 359 on 12 Nov 2026 → 369 on 13 Nov 2026 → 379 on 14 Nov 2026 → 389 on 15 Nov 2026 → 399 on 16 Nov 2026 → 409 on 17 Nov 2026 → 419 on 18 Nov 2026 → 429 on 19 Nov 2026 → 440 on 20 Nov 2026 → 450 on 21 Nov 2026 → 460 on 22 Nov 2026 → 470 on 23 Nov 2026 → 480 on 24 Nov 2026 → 490 on 25 Nov 2026 → 500 on 26 Nov 2026 → 510 on 27 Nov 2026 → 520 on 28 Nov 2026 → 530 on 29 Nov 2026 → 540 on 30 Nov 2026 → 550 on 1 Dec 2026 → 560 on 2 Dec 2026 → 570 on 3 Dec 2026 → 580 on 4 Dec 2026 → 590 on 5 Dec 2026 → 600 on 6 Dec 2026 → 610 on 7 Dec 2026 → 620 on 8 Dec 2026 → 630 on 9 Dec 2026 → 640 on 10 Dec 2026 → 650 on 11 Dec 2026 → 660 on 12 Dec 2026 → 670 on 13 Dec 2026 → 680 on 14 Dec 2026 → 720 on 18 Dec 2026
-- **Coding Score:** 891 → 929 → 961 → 999 → 1037 → 1067 → 1099 → 1133 → 1163 → 1199 → 1235 → 1269 → 1307 → 1335 → 1373 → 1405 → 1431 → 1457 → 1491 → 1521 → 1555 → 1593 → 1625 → 1657 → 1689 → 1715 → 1745 → 1779 → 1813 → 1843 → 1869 → 1899 → 1921 → 1943 → 1973 → 2081 on 18 Dec 2026
+- **Profile progress:** 339 solved (start) → 349 on 11 Nov 2026 → 359 on 12 Nov 2026 → 369 on 13 Nov 2026 → 379 on 14 Nov 2026 → 389 on 15 Nov 2026 → 399 on 16 Nov 2026 → 409 on 17 Nov 2026 → 419 on 18 Nov 2026 → 429 on 19 Nov 2026 → 440 on 20 Nov 2026 → 450 on 21 Nov 2026 → 460 on 22 Nov 2026 → 470 on 23 Nov 2026 → 480 on 24 Nov 2026 → 490 on 25 Nov 2026 → 500 on 26 Nov 2026 → 510 on 27 Nov 2026 → 520 on 28 Nov 2026 → 530 on 29 Nov 2026 → 540 on 30 Nov 2026 → 550 on 1 Dec 2026 → 560 on 2 Dec 2026 → 570 on 3 Dec 2026 → 580 on 4 Dec 2026 → 590 on 5 Dec 2026 → 600 on 6 Dec 2026 → 610 on 7 Dec 2026 → 620 on 8 Dec 2026 → 630 on 9 Dec 2026 → 640 on 10 Dec 2026 → 650 on 11 Dec 2026 → 660 on 12 Dec 2026 → 670 on 13 Dec 2026 → 680 on 14 Dec 2026 → 720 on 18 Dec 2026 → 730 on 19 Dec 2026 → 740 on 20 Dec 2026 → 750 on 21 Dec 2026
+- **Coding Score:** 891 → 929 → 961 → 999 → 1037 → 1067 → 1099 → 1133 → 1163 → 1199 → 1235 → 1269 → 1307 → 1335 → 1373 → 1405 → 1431 → 1457 → 1491 → 1521 → 1555 → 1593 → 1625 → 1657 → 1689 → 1715 → 1745 → 1779 → 1813 → 1843 → 1869 → 1899 → 1921 → 1943 → 1973 → 2081 on 18 Dec 2026 → 2121 on 19 Dec 2026 → 2149 on 20 Dec 2026 → 2181 on 21 Dec 2026
 
 ## Structure
 
@@ -512,3 +512,15 @@ Every daily run will save each accepted solution as a `.py` file in that day's f
 8. Sum Pairs Across Two BSTs (Easy) — https://www.geeksforgeeks.org/problems/brothers-from-different-root/1
 9. Check Consonants and Vowels (Easy) — https://www.geeksforgeeks.org/problems/consonants-and-vowels-check-java/1
 10. Ancestors in Binary Tree (Medium) — https://www.geeksforgeeks.org/problems/ancestors-in-binary-tree/1
+
+### 2026-12-21 — 10 solved
+1. Hollow Right Angle Triangle Pattern (Easy) — https://www.geeksforgeeks.org/problems/right-angle-triangle-2-1605689820--102106/1
+2. Inverted Triangle of Stars (Easy) — https://www.geeksforgeeks.org/problems/inverted-triangle-of-stars0110/1
+3. Snake and Ladder Problem (Medium) — https://www.geeksforgeeks.org/problems/snake-and-ladder-problem4816/1
+4. Get Longest Increasing Subsequence (Medium) — https://www.geeksforgeeks.org/problems/printing-longest-increasing-subsequence/1
+5. Mobile Numeric Keypad (Medium) — https://www.geeksforgeeks.org/problems/mobile-numeric-keypad5456/1
+6. Kth of Spiral Matrix Traversal (Medium) — https://www.geeksforgeeks.org/problems/find-nth-element-of-spiral-matrix/1
+7. Vertical Width of Binary Tree (Medium) — https://www.geeksforgeeks.org/problems/vertical-width-of-a-binary-tree/1
+8. Bracket Numbers (Easy) — https://www.geeksforgeeks.org/problems/print-bracket-number4058/1
+9. Palindrome Sentence (Easy) — https://www.geeksforgeeks.org/problems/string-palindromic-ignoring-spaces4723/1
+10. Union of Two Linked Lists (Easy) — https://www.geeksforgeeks.org/problems/union-of-two-linked-list/1
