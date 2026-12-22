@@ -6,8 +6,8 @@ Associate Software Engineer, Hexaware Technologies, Hyderabad
 - **Routine:** 10 problems every day, after the day's Naukri applications
 - **Language:** Python 3
 - **Focus:** Interview DSA — Easy + Medium, unsolved first
-- **Profile progress:** 339 solved (start) → 349 on 11 Nov 2026 → 359 on 12 Nov 2026 → 369 on 13 Nov 2026 → 379 on 14 Nov 2026 → 389 on 15 Nov 2026 → 399 on 16 Nov 2026 → 409 on 17 Nov 2026 → 419 on 18 Nov 2026 → 429 on 19 Nov 2026 → 440 on 20 Nov 2026 → 450 on 21 Nov 2026 → 460 on 22 Nov 2026 → 470 on 23 Nov 2026 → 480 on 24 Nov 2026 → 490 on 25 Nov 2026 → 500 on 26 Nov 2026 → 510 on 27 Nov 2026 → 520 on 28 Nov 2026 → 530 on 29 Nov 2026 → 540 on 30 Nov 2026 → 550 on 1 Dec 2026 → 560 on 2 Dec 2026 → 570 on 3 Dec 2026 → 580 on 4 Dec 2026 → 590 on 5 Dec 2026 → 600 on 6 Dec 2026 → 610 on 7 Dec 2026 → 620 on 8 Dec 2026 → 630 on 9 Dec 2026 → 640 on 10 Dec 2026 → 650 on 11 Dec 2026 → 660 on 12 Dec 2026 → 670 on 13 Dec 2026 → 680 on 14 Dec 2026 → 720 on 18 Dec 2026 → 730 on 19 Dec 2026 → 740 on 20 Dec 2026 → 750 on 21 Dec 2026
-- **Coding Score:** 891 → 929 → 961 → 999 → 1037 → 1067 → 1099 → 1133 → 1163 → 1199 → 1235 → 1269 → 1307 → 1335 → 1373 → 1405 → 1431 → 1457 → 1491 → 1521 → 1555 → 1593 → 1625 → 1657 → 1689 → 1715 → 1745 → 1779 → 1813 → 1843 → 1869 → 1899 → 1921 → 1943 → 1973 → 2081 on 18 Dec 2026 → 2121 on 19 Dec 2026 → 2149 on 20 Dec 2026 → 2181 on 21 Dec 2026
+- **Profile progress:** 339 solved (start) → 349 on 11 Nov 2026 → 359 on 12 Nov 2026 → 369 on 13 Nov 2026 → 379 on 14 Nov 2026 → 389 on 15 Nov 2026 → 399 on 16 Nov 2026 → 409 on 17 Nov 2026 → 419 on 18 Nov 2026 → 429 on 19 Nov 2026 → 440 on 20 Nov 2026 → 450 on 21 Nov 2026 → 460 on 22 Nov 2026 → 470 on 23 Nov 2026 → 480 on 24 Nov 2026 → 490 on 25 Nov 2026 → 500 on 26 Nov 2026 → 510 on 27 Nov 2026 → 520 on 28 Nov 2026 → 530 on 29 Nov 2026 → 540 on 30 Nov 2026 → 550 on 1 Dec 2026 → 560 on 2 Dec 2026 → 570 on 3 Dec 2026 → 580 on 4 Dec 2026 → 590 on 5 Dec 2026 → 600 on 6 Dec 2026 → 610 on 7 Dec 2026 → 620 on 8 Dec 2026 → 630 on 9 Dec 2026 → 640 on 10 Dec 2026 → 650 on 11 Dec 2026 → 660 on 12 Dec 2026 → 670 on 13 Dec 2026 → 680 on 14 Dec 2026 → 720 on 18 Dec 2026 → 730 on 19 Dec 2026 → 740 on 20 Dec 2026 → 750 on 21 Dec 2026 → 760 on 22 Dec 2026
+- **Coding Score:** 891 → 929 → 961 → 999 → 1037 → 1067 → 1099 → 1133 → 1163 → 1199 → 1235 → 1269 → 1307 → 1335 → 1373 → 1405 → 1431 → 1457 → 1491 → 1521 → 1555 → 1593 → 1625 → 1657 → 1689 → 1715 → 1745 → 1779 → 1813 → 1843 → 1869 → 1899 → 1921 → 1943 → 1973 → 2081 on 18 Dec 2026 → 2121 on 19 Dec 2026 → 2149 on 20 Dec 2026 → 2181 on 21 Dec 2026 → 2209 on 22 Dec 2026
 
 ## Structure
 
@@ -524,3 +524,15 @@ Every daily run will save each accepted solution as a `.py` file in that day's f
 8. Bracket Numbers (Easy) — https://www.geeksforgeeks.org/problems/print-bracket-number4058/1
 9. Palindrome Sentence (Easy) — https://www.geeksforgeeks.org/problems/string-palindromic-ignoring-spaces4723/1
 10. Union of Two Linked Lists (Easy) — https://www.geeksforgeeks.org/problems/union-of-two-linked-list/1
+
+### 2026-12-22 — 10 solved
+1. Insert at Bottom of Stack (Easy) — https://www.geeksforgeeks.org/problems/insert-an-element-at-the-bottom-of-a-stack/1
+2. Number Of Open Doors after n Toggles (Easy) — https://www.geeksforgeeks.org/problems/number-of-open-doors1552/1
+3. Decimal to Binary (Easy) — https://www.geeksforgeeks.org/problems/decimal-to-binary-1587115620/1
+4. Swap Odd and Even Bits (Easy) — https://www.geeksforgeeks.org/problems/swap-all-odd-and-even-bits-1587115621/1
+5. Copy Set Bits in Range (Easy) — https://www.geeksforgeeks.org/problems/copy-set-bits-in-range0623/1
+6. Swap Two Nibbles (Easy) — https://www.geeksforgeeks.org/problems/swap-two-nibbles-in-a-byte0446/1
+7. Smallest with d Digits and s Sum (Medium) — https://www.geeksforgeeks.org/problems/smallest-number5829/1
+8. Insert Interval (Medium) — https://www.geeksforgeeks.org/problems/insert-interval-1666733333/1
+9. Police and Thieves (Medium) — https://www.geeksforgeeks.org/problems/police-and-thieves--141631/1
+10. Shortest Job first (Medium) — https://www.geeksforgeeks.org/problems/shortest-job-first/1
