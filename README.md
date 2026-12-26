@@ -6,8 +6,8 @@ Associate Software Engineer, Hexaware Technologies, Hyderabad
 - **Routine:** 10 problems every day, after the day's Naukri applications
 - **Language:** Python 3
 - **Focus:** Interview DSA — Easy + Medium, unsolved first
-- **Profile progress:** 339 solved (start) → 349 on 11 Nov 2026 → 359 on 12 Nov 2026 → 369 on 13 Nov 2026 → 379 on 14 Nov 2026 → 389 on 15 Nov 2026 → 399 on 16 Nov 2026 → 409 on 17 Nov 2026 → 419 on 18 Nov 2026 → 429 on 19 Nov 2026 → 440 on 20 Nov 2026 → 450 on 21 Nov 2026 → 460 on 22 Nov 2026 → 470 on 23 Nov 2026 → 480 on 24 Nov 2026 → 490 on 25 Nov 2026 → 500 on 26 Nov 2026 → 510 on 27 Nov 2026 → 520 on 28 Nov 2026 → 530 on 29 Nov 2026 → 540 on 30 Nov 2026 → 550 on 1 Dec 2026 → 560 on 2 Dec 2026 → 570 on 3 Dec 2026 → 580 on 4 Dec 2026 → 590 on 5 Dec 2026 → 600 on 6 Dec 2026 → 610 on 7 Dec 2026 → 620 on 8 Dec 2026 → 630 on 9 Dec 2026 → 640 on 10 Dec 2026 → 650 on 11 Dec 2026 → 660 on 12 Dec 2026 → 670 on 13 Dec 2026 → 680 on 14 Dec 2026 → 720 on 18 Dec 2026 → 730 on 19 Dec 2026 → 740 on 20 Dec 2026 → 750 on 21 Dec 2026 → 760 on 22 Dec 2026 → 770 on 23 Dec 2026 → 780 on 24 Dec 2026 → 790 on 25 Dec 2026
-- **Coding Score:** 891 → 929 → 961 → 999 → 1037 → 1067 → 1099 → 1133 → 1163 → 1199 → 1235 → 1269 → 1307 → 1335 → 1373 → 1405 → 1431 → 1457 → 1491 → 1521 → 1555 → 1593 → 1625 → 1657 → 1689 → 1715 → 1745 → 1779 → 1813 → 1843 → 1869 → 1899 → 1921 → 1943 → 1973 → 2081 on 18 Dec 2026 → 2121 on 19 Dec 2026 → 2149 on 20 Dec 2026 → 2181 on 21 Dec 2026 → 2209 on 22 Dec 2026 → 2237 on 23 Dec 2026 → 2257 on 24 Dec 2026 → 2297 on 25 Dec 2026
+- **Profile progress:** 339 solved (start) → 349 on 11 Nov 2026 → 359 on 12 Nov 2026 → 369 on 13 Nov 2026 → 379 on 14 Nov 2026 → 389 on 15 Nov 2026 → 399 on 16 Nov 2026 → 409 on 17 Nov 2026 → 419 on 18 Nov 2026 → 429 on 19 Nov 2026 → 440 on 20 Nov 2026 → 450 on 21 Nov 2026 → 460 on 22 Nov 2026 → 470 on 23 Nov 2026 → 480 on 24 Nov 2026 → 490 on 25 Nov 2026 → 500 on 26 Nov 2026 → 510 on 27 Nov 2026 → 520 on 28 Nov 2026 → 530 on 29 Nov 2026 → 540 on 30 Nov 2026 → 550 on 1 Dec 2026 → 560 on 2 Dec 2026 → 570 on 3 Dec 2026 → 580 on 4 Dec 2026 → 590 on 5 Dec 2026 → 600 on 6 Dec 2026 → 610 on 7 Dec 2026 → 620 on 8 Dec 2026 → 630 on 9 Dec 2026 → 640 on 10 Dec 2026 → 650 on 11 Dec 2026 → 660 on 12 Dec 2026 → 670 on 13 Dec 2026 → 680 on 14 Dec 2026 → 720 on 18 Dec 2026 → 730 on 19 Dec 2026 → 740 on 20 Dec 2026 → 750 on 21 Dec 2026 → 760 on 22 Dec 2026 → 770 on 23 Dec 2026 → 780 on 24 Dec 2026 → 790 on 25 Dec 2026 → 800 on 26 Dec 2026
+- **Coding Score:** 891 → 929 → 961 → 999 → 1037 → 1067 → 1099 → 1133 → 1163 → 1199 → 1235 → 1269 → 1307 → 1335 → 1373 → 1405 → 1431 → 1457 → 1491 → 1521 → 1555 → 1593 → 1625 → 1657 → 1689 → 1715 → 1745 → 1779 → 1813 → 1843 → 1869 → 1899 → 1921 → 1943 → 1973 → 2081 on 18 Dec 2026 → 2121 on 19 Dec 2026 → 2149 on 20 Dec 2026 → 2181 on 21 Dec 2026 → 2209 on 22 Dec 2026 → 2237 on 23 Dec 2026 → 2257 on 24 Dec 2026 → 2297 on 25 Dec 2026 → 2335 on 26 Dec 2026
 
 ## Structure
 
@@ -572,3 +572,15 @@ Every daily run will save each accepted solution as a `.py` file in that day's f
 8. Construct Binary Tree from Parent Array (Medium) — https://www.geeksforgeeks.org/problems/construct-binary-tree-from-parent-array/1
 9. Triplet Family (Medium) — https://www.geeksforgeeks.org/problems/triplet-family/1
 10. Binary Tree to Circular DLL (Medium) — https://www.geeksforgeeks.org/problems/binary-tree-to-cdll/1
+
+### 2026-12-26 — 10 solved
+1. Hour and Minute Hands Angle (Medium) — https://www.geeksforgeeks.org/problems/angle-between-hour-and-minute-hand0545/1
+2. Jumping Numbers (Medium) — https://www.geeksforgeeks.org/problems/jumping-numbers3805/1
+3. Find n/k th in Linked list (Easy) — https://www.geeksforgeeks.org/problems/find-nk-th-node-in-linked-list/1
+4. Special Keyboard (Medium) — https://www.geeksforgeeks.org/problems/special-keyboard3018/1
+5. Dice Throw (Medium) — https://www.geeksforgeeks.org/problems/dice-throw5349/1
+6. Longest Alternating Subsequence (Medium) — https://www.geeksforgeeks.org/problems/longest-alternating-subsequence5951/1
+7. Ways to Construct Non-Adjacent Buildings (Medium) — https://www.geeksforgeeks.org/problems/count-possible-ways-to-construct-buildings5007/1
+8. Longest Palindromic Substring (Medium) — https://www.geeksforgeeks.org/problems/longest-palindrome-in-a-string1956/1
+9. Substring with Max Zero-One Diff (Medium) — https://www.geeksforgeeks.org/problems/maximum-difference-of-zeros-and-ones-in-binary-string4111/1
+10. Get Minimum Squares (Medium) — https://www.geeksforgeeks.org/problems/get-minimum-squares0538/1
